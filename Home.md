@@ -1,1 +1,1 @@
-Welcome to the rainbow wiki!
+Welcome to the Rainbow Wiki!
