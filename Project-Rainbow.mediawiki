@@ -1,11 +1,8 @@
 
-\\
-\\
-\\
-Hello Project Rainbow team! \\
-Here are notes produced following our first fortnightly co-working session and are updated as project document. \\
-Ask any questions when you next see us.\\
-Thanks for reading!\\
+Hello Project Rainbow team!
+Here are notes produced following our first fortnightly co-working session and are updated as project document.
+Ask any questions when you next see us.
+Thanks for reading!
 
 
 ===== Project Rainbow =====
